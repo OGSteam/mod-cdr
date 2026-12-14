@@ -1,5 +1,6 @@
 {
     "name": "ogsteam/mod-cdr",
+    "version": "2.0.0",
     "description": "OGSpy module that helps you to manage debris fields",
     "type": "ogspy-mod",
     "keywords": [
@@ -27,7 +28,6 @@
             "link": "cdr.php",
             "active": true,
             "admin_only": false,
-            "version": "2.0.0",
             "requires_ogspy": "4.1.0"
         }
     },
