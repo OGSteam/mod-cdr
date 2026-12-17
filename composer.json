@@ -1,5 +1,6 @@
 {
     "name": "ogsteam/mod-cdr",
+    "version": "2.0.0",
     "description": "OGSpy module that helps you to manage debris fields",
     "type": "ogspy-mod",
     "keywords": [
@@ -15,20 +16,20 @@
         }
     ],
     "require": {
-        "php": ">=7.2.0",
-        "ogsteam/ogspy": ">=3.3.6"
+        "php": ">=8.3",
+        "ogsteam/ogspy": ">=4.1.0"
     },
     "extra": {
-        "install_script": "install.php",
-        "update_script": "update.php",
-        "uninstall_script": "uninstall.php",
-        "mod_title": "Champs de ruines",
-        "menu_title": "Champs de ruines",
-        "action_name": "cdr",
-        "folder_name": "cdr",
-        "action_file": "cdr.php",
-        "active": true,
-        "admin": false
+        "ogspy": {
+            "title": "Champs de ruines",
+            "menu": "Champs de ruines",
+            "action": "cdr",
+            "root": "cdr",
+            "link": "cdr.php",
+            "active": true,
+            "admin_only": false,
+            "requires_ogspy": "4.1.0"
+        }
     },
     "homepage": "https://github.com/ogsteam/mod-cdr",
     "support": {
